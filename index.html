@@ -700,7 +700,7 @@ const TIME_PRESETS = ["11:30-17","11:30-19","11:30-20","12-21","13-21","14-21","
 function timeOptions(){
   const opts = ["11:30"];
   for(let h=12; h<=24; h++){ opts.push(String(h)); if(h<24) opts.push(h+":30"); }
-  for(let h=1; h<=5; h++){ opts.push(String(h)); if(h<5) opts.push(h+":30"); }
+  for(let h=1; h<=8; h++){ opts.push(String(h)); if(h<8) opts.push(h+":30"); }   // 12/12：残業で6時以降も選べるように（朝8時まで）
   return opts;
 }
 function timeOptionsHtml(emptyLabel){
